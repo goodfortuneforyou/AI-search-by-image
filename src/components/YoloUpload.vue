@@ -65,7 +65,6 @@
     </el-dialog>
   </div>
 </template>
-
 <script>
 import VueCropper from 'vue-cropperjs'
 import 'cropperjs/dist/cropper.css'
